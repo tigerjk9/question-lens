@@ -1,0 +1,7 @@
+{
+  "name": "question-lens",
+  "private": true,
+  "type": "module",
+  "description": "질문 렌즈 — 규칙 시험만 node로 돌린다. 화면은 빌드 없이 index.html을 그대로 연다.",
+  "scripts": { "test": "node --test test/rules.test.mjs" }
+}
